@@ -100,6 +100,10 @@ The findings highlight customer segments that may require further investigation 
 
 By combining Python-based analysis with Power BI visualisation, this project demonstrates the use of data analytics to support business understanding and data-driven decision-making.
 
+Dash-Board Overview
+
+![Customer Churn Dashboard](Churn_Dashboard_Overview.png)
+
 ---
 
 **Project Category:** Data Analytics | Customer Segmentation | Churn Analysis
